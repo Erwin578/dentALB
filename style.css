@@ -1,0 +1,20 @@
+.kreu {
+  display: flex;
+  justify-content: space-between; /* logo majtas, menuja djathtas */
+  align-items: center;            /* baraz në lartësi */
+  flex-wrap: wrap;
+  padding: 20px 40px;
+  background: #0a4d8c;
+}
+
+.logo,
+.menu {
+  margin: 0;
+  padding: 0;
+}
+
+.menu {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
