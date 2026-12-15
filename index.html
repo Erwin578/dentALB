@@ -13,34 +13,72 @@
 <body>
          <nav>
         <h1 id="header">Dental<span class="fundi">B</span></h1>
+             <details class="mobile-menu">
+                 <summary aria-label="Hap menunë">🦷</summary>
+                 <ul>
+                     <li><a href="#sherbiet">Shërbimet</a></li>
+                     <li><a href="#cmimet">Çmimet</a></li>
+                     <li><a href="#kontakti">Kontakti</a></li>
+                     <li><a href="dashboard.php">Rezervo takim</a></li>
+                     <li><a href="login.php">Login</a></li>
+                     <li><a href="signup.php">Sign Up</a></li>
+                 </ul>
+             </details>
         <ul class="menu">
             <li><a href="#sherbiet">Shërbimet</a></li>
             <li><a href="#cmimet">Çmimet</a></li>
             <li><a href="#kontakti">Kontakti</a></li>
-            <li><a href="login.html">Login</a></li>
-            <li><a href="signup.html" target="_blank">Sign Up</a></li>
+            <li><a href="dashboard.php">Rezervo takim</a></li>
+            <li><a href="login.php">Login</a></li>
+            <li><a href="signup.php">Sign Up</a></li>
         </ul>
     </nav>
-        <p id="paragraf">Welcome to DentalB! ketu do gjeni sherbimet tona.</p>
-        <p id="paragraf2">DentAlb, klinika e parë e shërbimeve dentare në Shqipëri.</p>
+       
     <h1 id="clinic-title">DentAlb</h1>
+    <div class="hero-copy">
+ <p id="paragraf">Welcome to <strong>DentalB</strong> - këtu do të gjeni shërbimet tona .</p>
+ <p id="paragraf2">DentalB, klinika e parë e shërbimeve dentare në Shqipëri.</p>
+    </div>
 
+    <div class="clinic-gallery">
+        <div class="clinic-photo clinic-photo-main">
+            <img class="clinic-image" src="Screenshot_6-12-2026_2042_.jpeg" alt="Klinika DentalB" loading="lazy">
+            <div class="photo-caption">
+                <strong>Klinika jonë</strong>
+                <span>Ambient modern dhe i pastër</span>
+            </div>
+            <span class="tooth-badge" aria-hidden="true">🦷</span>
+        </div>
+        <div class="clinic-photo clinic-photo-secondary">
+            <img class="clinic-image" src="klinika-dentare.1.jpg" alt="Klinika dentare" loading="lazy">
+            <div class="photo-caption">
+                <strong>Shërbim profesional</strong>
+                <span>Kujdes për çdo buzëqeshje</span>
+            </div>
+        </div>
+    </div>
+    <section class="services-section" id="sherbiet">
+        <div class="section-heading">
+            <span class="section-kicker">Shërbimet tona</span>
+            <h2>Kujdes i plotë për buzëqeshjen tuaj</h2>
+            <p>Zgjidhje moderne, të sigurta dhe të personalizuara për nevojat tuaja dentare.</p>
+        </div>
+        <ul class="services-list">
+            <li><span aria-hidden="true">✦</span> Pastrim profesional</li>
+            <li><span aria-hidden="true">✦</span> Zbardhim i dhëmbëve</li>
+            <li><span aria-hidden="true">✦</span> Implant dentar</li>
+            <li><span aria-hidden="true">✦</span> Konsultë ortodontike</li>
+        </ul>
+    </section>
 
-
-    <img class="clinic-image" src="Screenshot_6-12-2026_2042_.jpeg" alt="DentalB Clinic" loading="lazy"> 
-<br>
-    <h2 id="sherbiet">Shërbimet Tona</h2>
-    <p>Ne ofrojmë një gamë të gjerë shërbimesh dentare për të përmbushur nevojat tuaja. Disa nga shërbimet tona përfshijnë:</p>
-    <ul>
-        <li>Pastrim profesional</li>
-        <li>Zbardhim i dhëmbëve</li>
-        <li>Implant dentar</li>
-        <li>Konsultë ortodontike</li>
-    </ul>
-S
-    <h2 id="cmimet">Çmimet</h2>
-    <p>Çmimet tona janë të arsyeshme dhe transparente. Për më shumë detaje mbi çmimet, ju lutemi referojuni tabelës më poshtë.</p>
-<table border="1">
+    <section class="prices-section" id="cmimet">
+        <div class="section-heading">
+            <span class="section-kicker">Çmimet</span>
+            <h2>Zbuloni shërbimin e duhur për ju</h2>
+            <p>Çmime të qarta dhe të arsyeshme, pa surpriza të padukshme.</p>
+        </div>
+<div class="table-wrapper">
+<table class="prices-table">
     <tr>
         <th>Shërbimi</th>
         <th>Përshkrimi</th>
@@ -81,15 +119,39 @@ S
         <td>50 €</td>
     </tr>
 </table>
-    <h2 id="kontakti">Kontakti</h2>
-    <p>Për çdo pyetje ose për të caktuar një takim, ju lutemi na kontaktoni në:</p>
-    <ul>
-        <li><a href="mailto:info@dentalb.al">E-mail: info@dentalb.al</a></li>
-        <li><a href="tel:+355691234567">Telefon: 069 123 4567</a></li>
-    </ul>
-    <p>Për më shumë informacion mbi shërbimet tona, ju lutemi vizitoni faqen tonë të <a href="https://www.dentalb.al" target="_blank"> internetit</a> ose na kontaktoni direkt. </p>
-<img" src="klinika-dentare.1.jpg" alt="DentalB Clinic" loading="lazy">
+    </div>
+        </section>
+    <section class="contact-section" id="kontakti">
+        <h2>Kontakti</h2>
+        <p>Për çdo pyetje ose për të caktuar një takim, na kontaktoni.</p>
+        <div class="contact-cards">
+            <a class="contact-card" href="mailto:info@dentalb.al">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <span>
+                    <strong>E-mail</strong>
+                    info@dentalb.al
+                </span>
+            </a>
+            <a class="contact-card" href="tel:+355691234567">
+                <span class="contact-icon" aria-hidden="true">☎</span>
+                <span>
+                    <strong>Telefon</strong>
+                    069 123 4567
+                </span>
+            </a>
+            <a class="contact-card" href="https://www.dentalb.al" target="_blank" rel="noopener">
+                <span class="contact-icon" aria-hidden="true">🌐</span>
+                <span>
+                    <strong>Website</strong>
+                    dentalb.al
+                </span>
+            </a>
+        </div>
+    </section>
 
-</table> 
+    <footer class="site-footer">
+        <p>&copy; 2026 DentalB. Të gjitha të drejtat e rezervuara.</p>
+    </footer>
+    <script src="app.js"></script>
 </body>
 </html>
